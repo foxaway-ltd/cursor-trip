@@ -1,0 +1,13 @@
+{
+  "name": "foxaway-ltd",
+  "owner": {
+    "name": "FoxAway Ltd"
+  },
+  "plugins": [
+    {
+      "name": "getfoxaway-trip",
+      "source": "./plugins/getfoxaway-trip",
+      "description": "Compare meeting cities, flexible travel dates and daily budgets for a group trip."
+    }
+  ]
+}

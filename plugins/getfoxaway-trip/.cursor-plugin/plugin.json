@@ -1,0 +1,17 @@
+{
+  "name": "getfoxaway-trip",
+  "version": "1.0.0",
+  "description": "Compare meeting cities, flexible travel dates and daily budgets for a group trip.",
+  "author": {
+    "name": "FoxAway Ltd"
+  },
+  "homepage": "https://getfoxaway.com/developers/",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "travel",
+    "flight calendar",
+    "group trips",
+    "travel budget"
+  ]
+}
